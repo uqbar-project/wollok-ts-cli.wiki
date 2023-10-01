@@ -1,0 +1,4 @@
+## Diagrama dinámico
+
+Arquitectura
+
