@@ -1,3 +1,3 @@
 ## Wiki de wollok-ts-cli
 
-- [Diagrama dinámico](https://github.com/uqbar-project/wollok-ts-cli/wiki/Diagrama-dinámico)
+- [Dynamic diagram](https://github.com/uqbar-project/wollok-ts-cli/wiki/dynamic-diagram)
