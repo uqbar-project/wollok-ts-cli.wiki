@@ -53,7 +53,7 @@ The communication from client to server is achieved via **socket.io**, emitting 
 - initDiagram: dynamic diagram started for first time. The server will set the dark/light mode, and eventually any other configuration.
 - updateDiagram: any time there is a change in Wollok VM. We call `updateDiagram` 1. on start, 2. on any REPL command executed.
 
-![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/8f98e4f0-4aef-41d4-8ccd-b7611e7cb247)
+<img width="100" height="80" src="https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/8f98e4f0-4aef-41d4-8ccd-b7611e7cb247">
 
 ## Diagram Generator
 
