@@ -37,4 +37,11 @@ If you plan to change the typeface, keep in mind these resources:
 
 This strategy allows us to have all dependencies in local files inside the server: **you don't need Internet connection at all in order to run wollok-ts-cli and open a dynamic diagram**.
 
+![Diagrama Dinámico - local](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/8bf37ad2-533d-4d66-9733-491e95b09d63)
+
+All files in public are accessible via localhost:3000 web server.
+
+## Interaction between REPL and Dynamic Diagram
+
+
 
