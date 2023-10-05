@@ -69,5 +69,33 @@ This includes root references from REPL and wkos and their references.
 
 ### Imported definitions: dynamic diagram vs. VM
 
-Lets recap on "filters objects that doesn't belong to imported definitions for the current file"
+Lets recap on "filters objects that doesn't belong to imported definitions for the current file". If we have the following example:
 
+```wollok
+// file example1.wlk
+import example2.*
+import example3.*
+
+object pepita { }
+
+// file example2.wlk
+object raul { }
+
+// file example3.wlk
+object veronica { } 
+
+// file example4.wlk
+object r2d2 { }
+```
+
+Inside Wollok VM, we will have: pepita, raul, veronica, and example4.r2d2
+
+That said, in REPL console for `example1.wlk` trying to get a reference to `r2d2` will result in a reference error while `example4.r2d2` will work. We decided to filter `example4.r2d2` in the dynamic diagram to avoid showing references that could be misleading or confusing. If we generate the diagram for `example1` we'll only show pepita, raul & veronica.
+
+### Diagram generator's output
+
+A node will return
+
+- id: unique identifier
+- label: the shorter representation we can have for an Object. For example, dates will show `10/22/2023`, while strings will show `"pepita"`
+- type: `literal` for wollok built-in objects, `object` for custom objects or `null` (specific for null references).
