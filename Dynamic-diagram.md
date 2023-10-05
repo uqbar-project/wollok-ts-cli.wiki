@@ -113,9 +113,32 @@ An edge will return
 
 ## Diagram.js
 
-Reload diagram
+Goals achieved by `diagram.js` file:
 
-El método reloadDiagram es simple: elimina los nodos que dejaron de estar y eventualmente
+- Define styles for nodes & edges (dark & light mode)
+- Reload the diagram any time we receive the `updateDiagram` event
+- Change from dark mode to light mode or viceversa
 
-redibuja todo el layout de nuevo si la configuración Pin Objects está desactivada (por defecto): esto tiene como ventaja que los nodos quedan siempre bien dibujados y no hay colisiones, aunque eso cambia el lugar donde están los objetos.
-genera los nodos de los objetos nuevos, si la configuración Pin Objects está activada. Esto tiene como ventaja que cuando son muchos objetos (150), agregar un elemento solo lleva 8 ms, aunque es probable que los objetos colisionen y haya que moverlos manualmente.
+### Styles definition
+
+### Reload diagram
+
+This function
+
+- removes old nodes (they were garbage collected by last run). For example if we do
+
+```wollok
+const list = ["pepe", "palala"]
+```
+
+and then we do
+
+```wollok
+list.remove(0)
+```
+
+We will have 2 references: list and the first element "palala": "pepe" will no longer exist.
+
+- after that, we must take care of new objects. 
+  - if "Pin Objects" configuration is disabled (default behavior), **this redraws the whole graph**. It takes some time (less than 200ms up to 100 objects), but nodes are smoothly arranged (no collision).
+  - if "Pin Objects" configuration is enabled. Performance will be nice (especially for > 100 objects), although new nodes will appear overriding existing ones. Once you move a node it will remain in its position.
