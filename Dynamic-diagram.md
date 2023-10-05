@@ -28,7 +28,10 @@ We use `Inter` font inside the dynamic diagram page, but instead of using a CDN 
 
 This file is < 17 kb size, so it's not .gitignored, but we want to keep a minimum amount of typefaces (a.k.a. fonts) used. For now, just one is enough.
 
-If you plan to change the typeface, 
+If you plan to change the typeface, keep in mind these resources:
+
+- [5 steps to faster web fonts](https://iainbean.com/posts/2021/5-steps-to-faster-web-fonts/)
+- [Google Font helper](https://gwfh.mranftl.com/fonts), allows you to convert a google font into a woff file (collecting only required fonts of a specific typeface, remember that bold/italic/regular is a font and Inter/Verdana/Noto/Ubuntu is the typeface name)
 
 ### Run everything locally
 
