@@ -37,11 +37,21 @@ If you plan to change the typeface, keep in mind these resources:
 
 This strategy allows us to have all dependencies in local files inside the server: **you don't need Internet connection at all in order to run wollok-ts-cli and open a dynamic diagram**.
 
-![Diagrama Dinámico - local](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/8bf37ad2-533d-4d66-9733-491e95b09d63)
+![Diagrama Dinámico - local 2](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/e074ea43-0e2e-4b2d-bf1d-6190e75f14d0)
 
 All files in public are accessible via localhost:3000 web server.
 
 ## Interaction between REPL and Dynamic Diagram
+
+Every time we start the REPL, we have
+
+- a client process (the REPL)
+- and a server process (Node web server, hosting index.html with dynamic pages)
+
+The communication from client to server is achieved via **socket.io**, emitting these events:
+
+- initDiagram: dynamic diagram started for first time. The server will set the dark/light mode, and eventually any other configuration.
+- updateDiagram: any time there is a change in Wollok VM. We call `updateDiagram` 1. on start, 2. on any REPL command executed.
 
 
 
