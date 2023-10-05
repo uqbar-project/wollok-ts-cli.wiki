@@ -121,6 +121,55 @@ Goals achieved by `diagram.js` file:
 
 ### Styles definition
 
+During initialization, Cytoscape offers a css-ish style definition. We configure
+
+- literal nodes
+- object nodes
+- repl nodes (not visible, via `opacity = 0`)
+- null nodes
+- edges
+
+We have a special definition for dark mode:
+
+```js
+selector: `node[type = "literal"]`,
+...
+selector: `node[type = "literal"][mode = "dark"]`, // cytoscape way of selecting nodes with type and mode
+```
+
+Why not having `class` definitions in `diagram.css`? Because it makes difficult to customize, based on the data the diagram generator produces. For example, the edge style uses label, width and style definitions:
+
+```js
+  const edgeStyle = {
+    ...fontFace,
+    label: "data(label)",
+    width: "data(width)",        
+    "line-color": "#000000",
+    "line-style": "data(style)", // dotted or solid
+    ...
+}
+```
+
+Reuse of styles are done via constants:
+
+```js
+    style: [
+      {
+        selector: "node",
+        style: nodeStyle,
+      },
+      {
+        selector: `node[mode = "dark"]`,
+        style: {
+          ...nodeStyle,
+          "line-color": "#000000",
+          "background-color": "#4F709C",
+          "border-color": "#6F8FC0",
+          color: "#FFFFFF",
+        },
+      },
+```
+
 ### Reload diagram
 
 This function
@@ -142,3 +191,10 @@ We will have 2 references: list and the first element "palala": "pepe" will no l
 - after that, we must take care of new objects. 
   - if "Pin Objects" configuration is disabled (default behavior), **this redraws the whole graph**. It takes some time (less than 200ms up to 100 objects), but nodes are smoothly arranged (no collision).
   - if "Pin Objects" configuration is enabled. Performance will be nice (especially for > 100 objects), although new nodes will appear overriding existing ones. Once you move a node it will remain in its position.
+
+### Changing dark mode to light mode and viceversa
+
+Whenever a user clicks on the Dark Mode/Light Mode toggle button, we call `changeElementsMode` function that simply
+
+- adds the mode for each element: `currentElements.forEach(element => { element.data.mode = isDarkMode() ? 'dark' : 'light' })`
+- and reloads the diagram
