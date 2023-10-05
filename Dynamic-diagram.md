@@ -37,7 +37,7 @@ If you plan to change the typeface, keep in mind these resources:
 
 This strategy allows us to have all dependencies in local files inside the server: **you don't need Internet connection at all in order to run wollok-ts-cli and open a dynamic diagram**.
 
-![Diagrama Dinámico - local 2](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/e074ea43-0e2e-4b2d-bf1d-6190e75f14d0)
+![Diagrama Dinámico - local 2](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/e7124f62-89df-40a3-b157-a7d5195ae339)
 
 All files in public are accessible via localhost:3000 web server.
 
