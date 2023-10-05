@@ -33,7 +33,7 @@ If you plan to change the typeface, keep in mind these resources:
 - [5 steps to faster web fonts](https://iainbean.com/posts/2021/5-steps-to-faster-web-fonts/)
 - [Google Font helper](https://gwfh.mranftl.com/fonts), allows you to convert a google font into a woff file (collecting only required fonts of a specific typeface, remember that bold/italic/regular is a font and Inter/Verdana/Noto/Ubuntu is the typeface name)
 
-### Run everything locally
+### Running everything locally
 
 This strategy allows us to have all dependencies in local files inside the server: **you don't need Internet connection at all in order to run wollok-ts-cli and open a dynamic diagram**.
 
