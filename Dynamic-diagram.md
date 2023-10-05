@@ -97,5 +97,25 @@ That said, in REPL console for `example1.wlk` trying to get a reference to `r2d2
 A node will return
 
 - id: unique identifier
-- label: the shorter representation we can have for an Object. For example, dates will show `10/22/2023`, while strings will show `"pepita"`
-- type: `literal` for wollok built-in objects, `object` for custom objects or `null` (specific for null references).
+- label: the shorter representation we can have for an Object. For example, dates will show `10/22/2023`, while strings will show `"pepita"`, etc.
+- type: `literal` for wollok built-in objects, `object` for custom objects, `null` (specific for null references) or `REPL`.
+- fontsize: the font size based on label width (the longer the label the smaller the font size)
+- mode: light / dark -> not defined by diagram generator, but by the `diagram.js` file (see above explanation)
+
+An edge will return
+
+- id: unique identifier
+- source and target: ids of the referenced nodes
+- style: `dotted` for collections, `solid` for the rest
+- width: thicker for REPL references, normal for the rest
+- label: the name of the reference (like `energia`), except for set elements
+- fontsize: based on label width
+
+## Diagram.js
+
+Reload diagram
+
+El método reloadDiagram es simple: elimina los nodos que dejaron de estar y eventualmente
+
+redibuja todo el layout de nuevo si la configuración Pin Objects está desactivada (por defecto): esto tiene como ventaja que los nodos quedan siempre bien dibujados y no hay colisiones, aunque eso cambia el lugar donde están los objetos.
+genera los nodos de los objetos nuevos, si la configuración Pin Objects está activada. Esto tiene como ventaja que cuando son muchos objetos (150), agregar un elemento solo lleva 8 ms, aunque es probable que los objetos colisionen y haya que moverlos manualmente.
