@@ -84,6 +84,8 @@ You must go to `<project folder>/dist` and upload all the executable files to th
 
 (see the `Attach files by ...` link)
 
+Then you can hit `Publish Release` button.
+
 ### And that's it!
 
 From now on it should be downloadable via latest link.
