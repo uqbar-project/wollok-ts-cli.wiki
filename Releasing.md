@@ -84,4 +84,6 @@ You must go to `<project folder>/dist` and upload all the executable files to th
 
 (see the `Attach files by ...` link)
 
-### 
+### And that's it!
+
+From now on it should be downloadable via latest link.
