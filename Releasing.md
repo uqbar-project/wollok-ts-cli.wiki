@@ -15,7 +15,7 @@ Go to `package.json` file and change the version:
   "version": "0.0.5",
 ```
 
-Remember to follow [semantic versioning](https://semver.org/).
+Remember to follow [semantic versioning](https://semver.org/). Then **push it to master branch**.
 
 Make sure you have all these targets:
 
