@@ -1,3 +1,9 @@
+### Required skills
+
+- Typescript: Intermediate
+- NPM: Basic
+- Bash: Basic
+
 ### Working Environment
 
 Before anything else, you will need a *TypeScript* editor. We recomend [Visual Studio Code](https://code.visualstudio.com/) along with the following plugins:
