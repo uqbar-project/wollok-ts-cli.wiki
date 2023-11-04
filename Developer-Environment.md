@@ -1,8 +1,8 @@
 ### Required skills
 
-- Typescript: Intermediate
-- NPM: Basic
-- Bash: Basic
+- **Typescript**: Intermediate
+- **NPM**: Basic - install, run commands
+- **Bash / Git Bash**: Basic - run commands
 
 ### Working Environment
 
