@@ -22,7 +22,6 @@ Remember to follow [semantic versioning](https://semver.org/). Then **create a P
 ![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/54e3262f-7fd9-40ab-be55-2eb4d7275ea8)
 
 - Update the release: changelog should have wollok-ts version & important updates
-- Target: `master`
 - Create a custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.2.0` > Create tag on publish (it should match the one in `package.json` file)
 - Name the release X.Y.Z (same convention as before)
 
