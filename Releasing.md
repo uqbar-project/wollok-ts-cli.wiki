@@ -18,12 +18,16 @@ Remember to follow [semantic versioning](https://semver.org/). Then **create a P
 ### Create new release in Github
 
 - Go to [the draft release page in Github](https://github.com/uqbar-project/wollok-ts-cli/releases/tag/draft) for this repository.
+
+![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/54e3262f-7fd9-40ab-be55-2eb4d7275ea8)
+
 - Update the release: changelog should have wollok-ts version & important updates
 - Target: `master`
 - Create a custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.2.0` > Create tag on publish (it should match the one in `package.json` file)
 - Name the release X.Y.Z (same convention as before)
 
-![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/f5e1df8e-0320-4247-83d2-7e2ed1db805c)
+![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/cd5fe8cd-64b4-43da-baf8-82dc53de6b54)
+
 
 - Keep `Set as a pre-release` unchecked
 - Keep `Set as the latest release` checked
