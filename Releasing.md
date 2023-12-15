@@ -13,7 +13,7 @@ Go to `package.json` file and change the version:
 
 Check also `wollok-ts` version.
 
-Remember to follow [semantic versioning](https://semver.org/). Then **create a PR and merge it to default branch*.
+Remember to follow [semantic versioning](https://semver.org/). Then **create a PR and merge it to default branch**.
 
 ### Create new release in Github
 
