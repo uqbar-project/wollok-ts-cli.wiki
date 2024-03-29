@@ -13,6 +13,7 @@ Before anything else, you will need a *TypeScript* editor. We recomend [Visual S
 - [Move TS](https://marketplace.visualstudio.com/items?itemName=stringham.move-ts)
 - [Wollok Highlight](https://marketplace.visualstudio.com/items?itemName=uqbar.wollok-highlight)
 - [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+- [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 
 ### Node, npm, and dependencies
 
