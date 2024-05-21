@@ -32,6 +32,17 @@ Remember to follow [semantic versioning](https://semver.org/). Then **create a P
 - Keep `Set as the latest release` checked
 - Hit the `Save Draft` button
 
+### Publish to npm
+
+Login with a user that is a maintainer in the [npm package](https://www.npmjs.com/package/wollok-ts-cli)
+```bash
+npm login
+```
+Then run
+```bash
+npm publish
+```
+
 ### And that's it!
 
 From now on it should be downloadable via latest link.
