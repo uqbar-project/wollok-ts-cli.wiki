@@ -1,7 +1,7 @@
 
 These are the steps in order to publish a new release.
 
-### Upgrade version in package.json
+## Upgrade version in package.json
 
 Go to `package.json` file and change the version:
 
@@ -15,7 +15,7 @@ Check also `wollok-ts` version.
 
 Remember to follow [semantic versioning](https://semver.org/). Then **create a PR and merge it to default branch**.
 
-### Create new release in Github
+## Create new release in Github
 
 - Go to [the draft release page in Github](https://github.com/uqbar-project/wollok-ts-cli/releases/tag/draft) for this repository.
 
@@ -32,17 +32,20 @@ Remember to follow [semantic versioning](https://semver.org/). Then **create a P
 - Keep `Set as the latest release` checked
 - Hit the `Save Draft` button
 
-### Publish to npm
+## Publish to npm
 
 Login with a user that is a maintainer in the [npm package](https://www.npmjs.com/package/wollok-ts-cli)
+
 ```bash
 npm login
 ```
+
 Then run
+
 ```bash
 npm publish
 ```
 
-### And that's it!
+## And that's it!
 
 From now on it should be downloadable via latest link.
