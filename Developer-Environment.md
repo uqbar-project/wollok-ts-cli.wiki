@@ -77,6 +77,6 @@ If you open a Terminal in Debug mode
 
 TODO: picture
 
-### We, the People
+## We, the People
 
 If you need some human interaction, you're always welcome at [our Discord channel](https://discord.gg/Nv72jnTR). We also have [a list of first good issues](https://github.com/uqbar-project/wollok-ts-cli/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) you can take a look and ask for help to get more information.
