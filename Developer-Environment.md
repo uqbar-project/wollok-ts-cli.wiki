@@ -1,14 +1,14 @@
-### Required skills
+## Required skills
 
 - **Typescript**: Intermediate
 - **NPM**: Basic - install, run commands
 - **Bash / Git Bash**: Basic - run commands
 
-### Working Environment
+## Working Environment
 
 Take a look at [this page](https://uqbar-project.github.io/wollok-ts/pages/How-To-Contribute/Developer-environment.html) in order to install the required components for developing Wollok.
 
-### Unit tests
+## Unit tests
 
 You can run the whole test suite by executing
 
@@ -24,9 +24,13 @@ npx mocha --parallel -r ts-node/register/transpile-only test/run.test.ts
 
 (this runs only the `run.test.ts`  file)
 
-### Running and manual testing
+## Testing cli locally
+
+### Watch mode
 
 After that, you are ready to start working. You can build the project by running `npm run build`; this will compile all assets to the `/build` folder, leaving everything ready to run but, **if you are a developer, you will probably want to run `npm run watch` instead and leave it running in a separate window so it will update the `/build` folder whenever any code is changed** (notice that this only works for TS changes, to update any other kind of file you have to restart the watch).
+
+### Build & test
 
 Once the code has been built, you can **run the CLI** by running `npm start`. Remember that, while running through npm, you will need to add a `--` before any non npm related flags. For example, to see the application manual you can run
 
@@ -34,16 +38,45 @@ Once the code has been built, you can **run the CLI** by running `npm start`. Re
 npm start -- --help
 ```
 
-Another example, opening the repl on a certain file in a certain wollok project:
+Another example, opening REPL on a specific file in a Wollok project:
 
 ```bash
-npm start -- repl /home/you/myWollokProject/birds.wlk -p /home/you/myWollokProject/
+npm start -- repl /home/you/myWollokProject/birds.wlk -p /home/you/myWollokProject 
+    # --skipValidations in case the file has errors
 ```
 
-Finally, you can generate wollok-cli **executable binaries** (a.k.a. the distributable user-ready program) by running:
+## Testing the executable
+
+Finally, you can generate wollok-ts-cli **executable binaries** (a.k.a. the distributable user-ready program) by running:
 
 ```bash
 npm run pack
 ```
 
-And checking the `/dist` folder.
+And checking the `/dist` folder. For example, in Linux you can do the following:
+
+```bash
+# in wollok-ts-cli root folder
+sudo cp ./dist/wollok-ts-cli-linux-x64 /usr/bin/wollok
+# then go to any Wollok project and do
+wollok repl ...
+wollok test ...
+# or simply open VSC and run tests/REPL/programs inside the IDE
+```
+
+Another option could be
+
+```bash
+# only in Terminal
+./dist/wollok-ts-cli-linux-x64 repl /home/you/myWollokProject/birds.wlk -p /home/you/myWollokProject 
+```
+
+## Debugging
+
+If you open a Terminal in Debug mode
+
+TODO: picture
+
+### We, the People
+
+If you need some human interaction, you're always welcome at [our Discord channel](https://discord.gg/Nv72jnTR). We also have [a list of first good issues](https://github.com/uqbar-project/wollok-ts-cli/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) you can take a look and ask for help to get more information.
