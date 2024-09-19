@@ -6,14 +6,12 @@
 
 ### Working Environment
 
-Before anything else, you will need a *TypeScript* editor. We recomend [Visual Studio Code](https://code.visualstudio.com/) along with the following plugins:
+Take a look at [this page](https://uqbar-project.github.io/wollok-ts/pages/How-To-Contribute/Developer-environment.html) in order to install the required components for developing Wollok.
 
-- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-- [TypeScript Importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter)
-- [Move TS](https://marketplace.visualstudio.com/items?itemName=stringham.move-ts)
-- [Wollok Highlight](https://marketplace.visualstudio.com/items?itemName=uqbar.wollok-highlight)
-- [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+TODO CHEQUEAR
+
 - [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+
 
 ### Node, npm, and dependencies
 
