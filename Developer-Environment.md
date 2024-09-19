@@ -24,7 +24,7 @@ npx mocha --parallel -r ts-node/register/transpile-only test/run.test.ts
 
 (this runs only the `run.test.ts`  file)
 
-## Testing cli locally
+## Testing CLI locally
 
 ### Watch mode
 
