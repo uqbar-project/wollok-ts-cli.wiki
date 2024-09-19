@@ -29,4 +29,4 @@ You should see this dependency in Wollok-TS CLI `package.json` file:
     "wollok-ts": "file:../wollok-ts",
 ```
 
-From now on you can go to the [developer environment page](./Developer Environment) and run CLI locally.
+From now on you can go to the [developer environment page](https://github.com/uqbar-project/wollok-ts-cli/wiki/Developer-Environment) and run CLI locally.
