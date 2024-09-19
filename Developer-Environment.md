@@ -75,7 +75,11 @@ Another option could be
 
 If you open a Terminal in Debug mode
 
-TODO: picture
+![image](https://github.com/user-attachments/assets/592d92c7-8d36-4616-9876-d76b0da4ade5)
+
+you can add a breakpoint and run the tests:
+
+![debuggingWollokTsCLI](https://github.com/user-attachments/assets/d2a588dd-53fb-4c70-a62e-6339a97ffa5b)
 
 ## We, the People
 
