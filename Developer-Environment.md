@@ -81,6 +81,16 @@ you can add a breakpoint and run the tests:
 
 ![debuggingWollokTsCLI](https://github.com/user-attachments/assets/d2a588dd-53fb-4c70-a62e-6339a97ffa5b)
 
+You can also run and debug a project in Visual Studio Code by adding the following configuration to your launch.json:
+```
+    {
+      "command": " npm start -- run -g --port 4200 'myProgramFile.MyProgramName' --skipValidations -p 'path/to/my/project' ",
+      "name": "run my game",
+      "request": "launch",
+      "type": "node-terminal"
+    }
+```
+
 ## We, the People
 
 If you need some human interaction, you're always welcome at [our Discord channel](https://discord.gg/Nv72jnTR). We also have [a list of first good issues](https://github.com/uqbar-project/wollok-ts-cli/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) you can take a look and ask for help to get more information.
