@@ -20,8 +20,8 @@ Remember to follow [semantic versioning](https://semver.org/). Then **create a P
 In a terminal, execute the following command:
 
 ```bash
-git tag -a v1.1.10 -m "1.1.10" # replace 1.1.10 with the current version
-git push origin v1.1.10
+git tag -a v0.2.0 -m "0.2.0" # replace 0.2.0 with the current version
+git push origin v0.2.0
 ```
 
 
