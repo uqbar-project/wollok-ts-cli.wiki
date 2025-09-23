@@ -15,6 +15,16 @@ Check also `wollok-ts` version.
 
 Remember to follow [semantic versioning](https://semver.org/). Then **create a PR and merge it to default branch**.
 
+## Create a tag
+
+In a terminal, execute the following command:
+
+```bash
+git tag -a v1.1.10 -m "1.1.10" # replace 1.1.10 with the current version
+git push origin v1.1.10
+```
+
+
 ## Create new release in Github
 
 - Go to [the draft release page in Github](https://github.com/uqbar-project/wollok-ts-cli/releases/tag/draft) for this repository.
