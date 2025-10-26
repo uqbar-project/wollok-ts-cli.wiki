@@ -45,7 +45,7 @@ npm start -- repl /home/you/myWollokProject/birds.wlk -p /home/you/myWollokProje
     # --skipValidations in case the file has errors
 ```
 
-## Testing the executable
+## Packing the executable (not available since v1.0.0)
 
 Finally, you can generate wollok-ts-cli **executable binaries** (a.k.a. the distributable user-ready program) by running:
 
