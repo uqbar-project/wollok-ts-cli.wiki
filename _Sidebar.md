@@ -1,5 +1,6 @@
 
 - [Home](https://github.com/uqbar-project/wollok-ts-cli/wiki)
+- [Commands](https://github.com/uqbar-project/wollok-ts-cli/wiki/Commands)
 - [Components](https://github.com/uqbar-project/wollok-ts-cli/wiki/Components)
   - [Dynamic diagram](https://github.com/uqbar-project/wollok-ts-cli/wiki/Dynamic-diagram)
   - [Wollok Game](https://github.com/uqbar-project/wollok-ts-cli/wiki/Wollok-Game)
