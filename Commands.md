@@ -90,8 +90,8 @@ Running 3 tests...
 
 ```zsh
 ➜  example git:(master) ✗ wollok test pepita
-🧪 Running all tests matching pepita on /Users/palumbon/git/example
-🌏 Building environment for /Users/palumbon/git/example...
+🧪 Running all tests matching pepita on /Users/palumbon/example
+🌏 Building environment for /Users/palumbon/example...
 
 ✓ No problems found building the environment!
 ✓ No errors or warnings found! 
@@ -105,8 +105,8 @@ Running 1 tests...
  ✓ 1 passed   
 
 ➜  example git:(master) ✗ wollok test example
-🧪 Running all tests matching example on /Users/palumbon/git/example
-🌏 Building environment for /Users/palumbon/git/example...
+🧪 Running all tests matching example on /Users/palumbon/example
+🌏 Building environment for /Users/palumbon/example...
 
 ✓ No problems found building the environment!
 ✓ No errors or warnings found! 
